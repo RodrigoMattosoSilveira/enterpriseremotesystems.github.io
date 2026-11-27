@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enterprise Remote Systems</title>
+  <meta name="description" content="Real-time current accounts and work planning for remote site collaborators. Stop leakage and end-of-rotation disputes.">
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --text: #1a1a1a;
+      --muted: #4a5568;
+      --accent: #0f766e;
+      --accent-hover: #0d9488;
+      --card: #ffffff;
+      --border: #e2e8f0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 17px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Language switcher */
+    .lang-switch {
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.5rem;
+      padding: 1rem 0;
+      font-size: 0.9rem;
+    }
+
+    .lang-switch button {
+      background: none;
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.75rem;
+      border-radius: 4px;
+      cursor: pointer;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .lang-switch button.active {
+      background: var(--accent);
+      color: white;
+      border-color: var(--accent);
+    }
+
+    .lang-switch button:hover:not(.active) {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Sections */
+    section {
+      padding: 1.0rem 0;
+    }
+
+    .hero {
+      padding-top: 1.5rem;
+      padding-bottom: 3rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero .tagline {
+      font-size: 1.2rem;
+      color: var(--muted);
+      max-width: 540px;
+      margin: 0 auto 1.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      padding: 0.85rem 1.75rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background 0.15s;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 650;
+      margin-bottom: 0.75rem;
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .benefits {
+      list-style: none;
+      margin-top: 0.5rem;
+    }
+
+    .benefits li {
+      position: relative;
+      padding-left: 1.5rem;
+      margin-bottom: 0.65rem;
+      color: var(--muted);
+    }
+
+    .benefits li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .contact-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.75rem;
+      text-align: center;
+    }
+
+    .contact-box p {
+      margin-bottom: 1rem;
+    }
+
+    .email-link {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .email-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 0 2.5rem;
+      font-size: 0.85rem;
+      color: #718096;
+    }
+
+    /* Language content */
+    [data-lang] {
+      display: none;
+    }
+
+    [data-lang].active {
+      display: block;
+    }
+
+    @media (min-width: 640px) {
+      .hero h1 {
+        font-size: 2.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Language Switcher -->
+    <div class="lang-switch">
+      <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+      <button id="btn-pt" onclick="setLang('pt')">Português</button>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div data-lang="en" class="active">
+        <h1>Enterprise Remote Systems</h1>
+        <p class="tagline">Real-time current accounts and work planning for collaborators at remote sites.</p>
+        <a href="#contact" class="btn">Contact us</a>
+      </div>
+      <div data-lang="pt">
+        <h1>Enterprise Remote Systems</h1>
+        <p class="tagline">Contas correntes em tempo real e planejamento de trabalho para colaboradores em locais remotos.</p>
+        <a href="#contact" class="btn">Fale conosco</a>
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section>
+      <div data-lang="en" class="active">
+        <h2>The problem</h2>
+        <p>Most businesses that run remote locations still manage collaborators with disconnected spreadsheets, oral instructions, and paper slips.</p>
+        <p>The result is financial leakage, inventory losses, and nasty disputes at the end of 90-day journeys.</p>
+      </div>
+      <div data-lang="pt">
+        <h2>O problema</h2>
+        <p>A maioria das empresas que operam locais remotos ainda gerencia colaboradores com planilhas desconectadas, instruções orais e bilhetes de papel.</p>
+        <p>O resultado é vazamento financeiro, perdas de inventário e disputas desagradáveis no final das jornadas de 90 dias.</p>
+      </div>
+    </section>
+
+    <!-- SOLUTION -->
+    <section>
+      <div data-lang="en" class="active">
+        <h2>The solution</h2>
+        <p>Enterprise Remote Systems gives you a single, reliable, real-time record of each collaborator’s work, earnings, expenses, and current account balance — visible to both the company and the collaborator.</p>
+      </div>
+      <div data-lang="pt">
+        <h2>A solução</h2>
+        <p>O Enterprise Remote Systems oferece um registro único, confiável e em tempo real do trabalho, ganhos, despesas e saldo da conta corrente de cada colaborador — visível tanto para a empresa quanto para o colaborador.</p>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section>
+      <div data-lang="en" class="active">
+        <h2>What you get</h2>
+        <ul class="benefits">
+          <li>Stop financial and inventory leakage</li>
+          <li>Eliminate end-of-rotation disputes</li>
+          <li>One source of truth for company and collaborators</li>
+          <li>Simple enough for real field use</li>
+        </ul>
+      </div>
+      <div data-lang="pt">
+        <h2>O que você ganha</h2>
+        <ul class="benefits">
+          <li>Pare o vazamento financeiro e de inventário</li>
+          <li>Elimine disputas no final das rotações</li>
+          <li>Uma única fonte da verdade para empresa e colaboradores</li>
+          <li>Simples o suficiente para uso real em campo</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="contact-box">
+        <div data-lang="en" class="active">
+          <h2>Ready to replace the spreadsheets?</h2>
+          <p>Send us a message and we’ll get back to you quickly.</p>
+          <a class="email-link" href="mailto:contact@enterpriseremotesystems.com">contact@enterpriseremotesystems.com</a>
+        </div>
+        <div data-lang="pt">
+          <h2>Pronto para substituir as planilhas?</h2>
+          <p>Envie uma mensagem e responderemos rapidamente.</p>
+          <a class="email-link" href="mailto:contact@enterpriseremotesystems.com">contact@enterpriseremotesystems.com</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div data-lang="en" class="active">
+        Enterprise Remote Systems
+      </div>
+      <div data-lang="pt">
+        Enterprise Remote Systems
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      // Update buttons
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+
+      // Update content
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+      });
+
+      // Update html lang attribute
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
