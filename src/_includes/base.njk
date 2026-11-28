@@ -20,6 +20,32 @@
       margin: 0;
       cursor: pointer;
     }
+    .contact-trigger-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.5rem 1.1rem;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.2;
+      color: #ffffff;
+      background-color: #0f172a; /* Solid dark slate background — swap to your brand color if preferred */
+      border: 1px solid #0f172a;
+      border-radius: 6px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .contact-trigger-btn:hover {
+      background-color: #1e293b;
+      border-color: #1e293b;
+    }
+
+    .contact-trigger-btn:active {
+      transform: scale(0.98);
+    }
     .contact-modal {
       position: fixed;
       inset: 0;
