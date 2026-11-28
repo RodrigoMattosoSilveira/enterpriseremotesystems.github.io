@@ -21,26 +21,29 @@
       cursor: pointer;
     }
     .contact-trigger-btn {
+      appearance: none;
+      -webkit-appearance: none;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 0.5rem 1.1rem;
+      margin-top: 1rem;
+      margin-bottom: 0;
+      padding: 0.65rem 1.35rem;
       font-family: inherit;
       font-size: 0.95rem;
       font-weight: 600;
       line-height: 1.2;
-      color: #ffffff;
-      background-color: #0f172a; /* Solid dark slate background — swap to your brand color if preferred */
-      border: 1px solid #0f172a;
+      color: #ffffff !important;
+      background-color: #2563eb !important;
+      border: 1px solid #2563eb !important;
       border-radius: 6px;
-      text-decoration: none;
       cursor: pointer;
-      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+      transition: background-color 0.2s ease, transform 0.1s ease;
     }
 
     .contact-trigger-btn:hover {
-      background-color: #1e293b;
-      border-color: #1e293b;
+      background-color: #1d4ed8 !important;
+      border-color: #1d4ed8 !important;
     }
 
     .contact-trigger-btn:active {
@@ -219,9 +222,13 @@
     section { padding: 1.0rem 0; }
 
     .hero {
-      padding-top: 1.5rem;
+      padding-top: 1.0rem;
       padding-bottom: 3rem;
       text-align: center;
+    }
+    .hero + section {
+      padding-top: 1.0rem;
+      margin-top: 0;
     }
 
     .hero h1 {
