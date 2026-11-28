@@ -10,6 +10,12 @@ permalink: /
   <h1>Enterprise Remote Systems</h1>
   <p class="tagline">Real-time current accounts and work planning for collaborators at remote sites.</p>
 </section>
+<!-- 1. VISIBLE TRIGGER BUTTON (Place in your navbar/header or hero section) -->
+<button type="button" class="contact-trigger-btn" data-open-modal="contact-modal">
+  Contact Us
+</button>
+
+<!-- 2. HIDDEN POPUP MODAL FORM (Place near the bottom of the page) -->
 <dialog id="contact-modal" class="contact-modal">
   <div class="contact-modal-inner">
     <div class="contact-modal-header">
@@ -38,7 +44,7 @@ permalink: /
       </div>
 
       <input type="hidden" name="_subject" value="New Website Inquiry (EN)" />
-      <button type="submit" class="contact-btn">Send Message</button>
+      <button type="submit" class="contact-submit-btn">Send Message</button>
       <div class="form-status" role="status" aria-live="polite"></div>
     </form>
   </div>
@@ -68,6 +74,7 @@ permalink: /
   <div class="contact-box">
     <h2>Ready to replace the spreadsheets?</h2>
     <p>Send us a message and we’ll get back to you quickly.</p>
-    <p>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a>Contact us</p>
+    <p>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p>Contact us</p>
   </div>
 </section>
