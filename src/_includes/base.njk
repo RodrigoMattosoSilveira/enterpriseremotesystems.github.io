@@ -90,37 +90,48 @@
     }
 
     /* Primary & Trigger Buttons (matches your site's teal --accent) */
-    .btn,
-    .contact-trigger-btn {
+    .btn {
+        display: inline-block;
+        background: var(--accent);
+        color: white;
+        text-decoration: none;
+        padding: 0.85rem 1.75rem;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 1rem;
+        transition: background 0.15s;
+      }
+
+      .btn:hover { background: var(--accent-hover); }
+
+      button.contact-trigger-btn {
         appearance: none;
         -webkit-appearance: none;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        background-color: var(--accent);
-        color: #ffffff;
-        border: 1px solid var(--accent);
+        background-color: var(--accent) !important;
+        color: #ffffff !important;
+        border: 1px solid var(--accent) !important;
         text-decoration: none;
-        padding: 0.9rem 2rem;
-        border-radius: 6px;
+        padding: 1rem 2.25rem !important;
+        border-radius: 8px !important;
         font-family: inherit;
-        font-weight: 600;
-        font-size: 1.1rem;
-        line-height: 1.2;
+        font-weight: 600 !important;
+        font-size: 1.15rem !important;
+        line-height: 1.2 !important;
         cursor: pointer;
         transition: background-color 0.15s, border-color 0.15s, transform 0.1s;
-    }
+      }
 
-    .btn:hover,
-    .contact-trigger-btn:hover {
-      background-color: var(--accent-hover);
-      border-color: var(--accent-hover);
-    }
+      button.contact-trigger-btn:hover {
+        background-color: var(--accent-hover) !important;
+        border-color: var(--accent-hover) !important;
+      }
 
-    .contact-trigger-btn:active {
-      transform: scale(0.98);
-    }
-
+      button.contact-trigger-btn:active {
+        transform: scale(0.98);
+      }
     h2 {
       font-size: 1.25rem;
       font-weight: 650;
