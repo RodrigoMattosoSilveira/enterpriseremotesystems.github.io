@@ -9,9 +9,22 @@ permalink: /pt/
 <section class="hero">
   <h1>Enterprise Remote Systems</h1>
   <p class="tagline">Contas correntes em tempo real e planejamento de trabalho para colaboradores em locais remotos.</p>
-  <a href="mailto:{{ site.email }}?subject=Contato%20pelo%20Site">Fale conosco</a>
-</section>
+  <h2>Fale conosco</h2>
+  <form action="{{ site.formspreeEndpoint }}" method="POST">
+    <label for="nome">Nome</label>
+    <input type="text" id="nome" name="name" required />
 
+    <label for="email-pt">E-mail</label>
+    <input type="email" id="email-pt" name="email" required />
+
+    <label for="mensagem">Mensagem</label>
+    <textarea id="mensagem" name="message" rows="5" required></textarea>
+
+    <!-- Hidden tag to identify language in your inbox -->
+    <input type="hidden" name="_subject" value="Novo Contato pelo Site (PT)" />
+
+    <button type="submit">Enviar Mensagem</button>
+  </form>
 <section>
   <h2>O problema</h2>
   <p>A maioria das empresas que operam locais remotos ainda gerencia colaboradores com planilhas desconectadas, instruções orais e bilhetes de papel.</p>
@@ -37,6 +50,6 @@ permalink: /pt/
   <div class="contact-box">
     <h2>Pronto para substituir as planilhas?</h2>
     <p>Envie uma mensagem e responderemos rapidamente.</p>
-  <a href="mailto:{{ site.email }}?subject=Contato%20pelo%20Site">Fale conosco</a>
+    <p>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a>Fale conosco</p>
   </div>
 </section>
