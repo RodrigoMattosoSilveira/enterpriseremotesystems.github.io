@@ -6,35 +6,43 @@ description: Real-time current accounts and work planning for remote site collab
 permalink: /
 ---
 
-<section id="contact" class="contact-section">
+<section class="hero">
   <h1>Enterprise Remote Systems</h1>
-  <h2>Contact Us</h2>
-  <p class="contact-subtitle">Send us a message and we will get back to you shortly.</p>
-
-  <form class="ajax-contact-form" action="{{ site.formspreeEndpoint }}" method="POST"
-        data-sending="Sending..."
-        data-success="Message sent! Thank you for reaching out."
-        data-error="Something went wrong. Please try again or email us directly.">
-    <div class="form-group">
-      <label for="name">Name</label>
-      <input type="text" id="name" name="name" placeholder="Jane Doe" required />
-    </div>
-
-    <div class="form-group">
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" placeholder="jane@example.com" required />
-    </div>
-
-    <div class="form-group">
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
-    </div>
-
-    <input type="hidden" name="_subject" value="New Website Inquiry (EN)" />
-    <button type="submit" class="contact-btn">Send Message</button>
-    <div class="form-status" role="status" aria-live="polite"></div>
-  </form>
+  <p class="tagline">Real-time current accounts and work planning for collaborators at remote sites.</p>
 </section>
+<dialog id="contact-modal" class="contact-modal">
+  <div class="contact-modal-inner">
+    <div class="contact-modal-header">
+      <h2>Contact Us</h2>
+      <button type="button" class="modal-close-btn" aria-label="Close modal">&times;</button>
+    </div>
+    <p class="contact-subtitle">Send us a message and we will get back to you shortly.</p>
+
+    <form class="ajax-contact-form" action="{{ site.formspreeEndpoint }}" method="POST"
+          data-sending="Sending..."
+          data-success="Message sent! Thank you for reaching out."
+          data-error="Something went wrong. Please try again or email us directly.">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+      </div>
+
+      <input type="hidden" name="_subject" value="New Website Inquiry (EN)" />
+      <button type="submit" class="contact-btn">Send Message</button>
+      <div class="form-status" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</dialog>
 <section>
   <h2>The problem</h2>
   <p>Most businesses that run remote locations still manage collaborators with disconnected spreadsheets, oral instructions, and paper slips.</p>
